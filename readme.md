@@ -21,7 +21,7 @@ A super simple Python ~~command-line tool~~ TUI for downloading audio tracks fro
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/RalkeyOfficial/soundcloud-downloader.git
+   git clone https://github.com/KRYPT-AUDIO/soundcloud-downloader.git
    cd soundcloud-downloader
    ```
 
